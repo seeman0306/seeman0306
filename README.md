@@ -2,7 +2,7 @@
 
 <img src="./assets/header.svg" alt="Terminal: Seeman G, AWS Student Builder Group Leader at Ramco Institute of Technology, open to internships" width="100%" />
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Visitors&color=1F5FBF&style=flat-square" alt="Visitors" />
+<img src="https://komarev.com/ghpvc/?username=seeman0306&label=Visitors&color=1F5FBF&style=flat-square" alt="Visitors" />
 <img src="https://img.shields.io/badge/Rajapalayam-India-12203A?style=flat-square" alt="Location" />
 <img src="https://img.shields.io/badge/Status-Open%20to%20internships-F2A900?style=flat-square" alt="Open to internships" />
 
@@ -73,18 +73,18 @@ I am a third-year Computer Science student who leads the AWS Student Builder Gro
 ### 🐍 My contribution graph, eaten daily
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake-dark.svg" alt="Snake eating my contribution graph" width="100%" />
+  <img src="https://raw.githubusercontent.com/seeman0306/seeman0306/output/github-snake-dark.svg" alt="Snake eating my contribution graph" width="100%" />
 </p>
 
 ### 📈 Live activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0B1220&color=58A6FF&line=F2A900&point=FFFFFF&area=true&area_color=1F5FBF&hide_border=true" alt="Contribution activity graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=seeman0306&bg_color=0B1220&color=58A6FF&line=F2A900&point=FFFFFF&area=true&area_color=1F5FBF&hide_border=true" alt="Contribution activity graph" width="100%" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0B1220&title_color=58A6FF&icon_color=F2A900&text_color=C9D1D9" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0B1220&title_color=58A6FF&text_color=C9D1D9" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=seeman0306&show_icons=true&hide_border=true&bg_color=0B1220&title_color=58A6FF&icon_color=F2A900&text_color=C9D1D9" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seeman0306&layout=compact&hide_border=true&bg_color=0B1220&title_color=58A6FF&text_color=C9D1D9" alt="Top languages" />
 </p>
 
 <div align="center">
@@ -93,6 +93,5 @@ I am a third-year Computer Science student who leads the AWS Student Builder Gro
 
 <a href="https://www.linkedin.com/in/g-seeman"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:seeman0306@gmail.com"><img src="https://img.shields.io/badge/Email-12203A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-1F5FBF?style=for-the-badge&logo=microsoftedge&logoColor=white" alt="Portfolio" /></a>
 
 </div>
