@@ -76,15 +76,10 @@ I am a third-year Computer Science student who leads the AWS Student Builder Gro
   <img src="https://raw.githubusercontent.com/seeman0306/seeman0306/output/github-snake-dark.svg" alt="Snake eating my contribution graph" width="100%" />
 </p>
 
-### 📈 Live activity
+### 📈 Live stats
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=seeman0306&bg_color=0B1220&color=58A6FF&line=F2A900&point=FFFFFF&area=true&area_color=1F5FBF&hide_border=true" alt="Contribution activity graph" width="100%" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=seeman0306&show_icons=true&hide_border=true&bg_color=0B1220&title_color=58A6FF&icon_color=F2A900&text_color=C9D1D9" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seeman0306&layout=compact&hide_border=true&bg_color=0B1220&title_color=58A6FF&text_color=C9D1D9" alt="Top languages" />
+  <img src="./assets/live-stats.svg" alt="Live GitHub stats: contributions, repositories, stars, followers and top languages" width="100%" />
 </p>
 
 <div align="center">
