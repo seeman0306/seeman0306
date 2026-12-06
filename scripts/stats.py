@@ -64,20 +64,20 @@ def render(d):
         for i, (name, v) in enumerate(langs):
             w = 880 * v / total
             c = COLORS.get(name, FALLBACK[i % len(FALLBACK)])
-            bar.append(f'<rect x="{x:.1f}" y="140" width="{max(w-2,1):.1f}" height="12" rx="3" fill="{c}"/>')
+            bar.append(f'<rect x="{x:.1f}" y="152" width="{max(w-2,1):.1f}" height="12" rx="3" fill="{c}"/>')
             x += w
             lx = 10 + (i % 3) * 296
-            ly = 186 + (i // 3) * 26
+            ly = 196 + (i // 3) * 26
             legend.append(f'<circle cx="{lx+6}" cy="{ly-5}" r="6" fill="{c}"/><text x="{lx+20}" y="{ly}" class="l">{escape(name)} {100*v/total:.0f}%</text>')
     else:
-        legend.append('<text x="10" y="170" class="l">Languages appear here once public code is pushed.</text>')
+        legend.append('<text x="10" y="180" class="l">Languages appear here once public code is pushed.</text>')
     today = datetime.datetime.now(datetime.timezone.utc).strftime("%d %b %Y, %H:%M UTC")
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-label="Live GitHub stats">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-label="Live GitHub stats">
 <style>.n{{font:800 34px 'Segoe UI',Arial,sans-serif;fill:#FFFFFF}}.l{{font:500 14px 'Segoe UI',Arial,sans-serif;fill:#8FA6C4}}.h{{font:600 14px 'Segoe UI',Arial,sans-serif;fill:#DCE5F0}}</style>
 {"".join(parts)}
-<text x="10" y="128" class="h">Languages across my public repositories</text>
+<text x="10" y="138" class="h">Languages across my public repositories</text>
 {"".join(bar)}{"".join(legend)}
-<text x="890" y="240" text-anchor="end" class="l" font-size="12">Updated {today}</text>
+<text x="890" y="260" text-anchor="end" class="l" font-size="12">Updated {today}</text>
 </svg>'''
 
 
